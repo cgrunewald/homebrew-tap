@@ -24,9 +24,9 @@ brew upgrade cgrunewald/tap/sr
 ## Maintain the tap
 
 Add each new tool in its own file under `Formula/`. To release an update to
-sr, push a new version tag in the sr repository and update both `tag` and
-`revision` in [Formula/sr.rb](Formula/sr.rb). Get the commit ID in the sr
-checkout with `git rev-list -n 1 <tag>`.
+sr, push a new version tag in the sr repository. Update the archive URL and
+SHA-256 checksum in [Formula/sr.rb](Formula/sr.rb) and open a pull request.
+CI installs and tests the proposed formula on macOS.
 
 ## License
 
