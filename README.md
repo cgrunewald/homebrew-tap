@@ -1,6 +1,6 @@
 # Homebrew tap for cgrunewald
 
-Install [sr](https://github.com/cgrunewald/sr) to run Claude Code and Codex
+Install [sr](https://github.com/cgrunewald/sr) to run Claude Code, Codex, Antigravity and Grok Build
 across multiple accounts on macOS or Linux.
 
 ```sh
@@ -8,8 +8,8 @@ brew install cgrunewald/tap/sr
 sr --help
 ```
 
-Homebrew adds the tap automatically and builds sr with Go. Install the
-`claude` or `codex` CLI separately for each provider you use.
+Homebrew adds the tap automatically and builds sr with Go. Install the provider CLIs you use separately. The supported commands are
+`claude`, `codex`, `agy` and `grok`. See the [sr setup guide](https://github.com/cgrunewald/sr#install).
 
 On macOS, Homebrew checks the standalone Command Line Tools before building.
 If an update is pending, you can also download a [prebuilt sr binary](https://github.com/cgrunewald/sr/releases/latest).
