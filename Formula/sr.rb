@@ -4,6 +4,7 @@ class Sr < Formula
   url "https://github.com/cgrunewald/sr.git",
       tag:      "v0.1.0",
       revision: "ef7c7b5360d838b0d8cfbaa6b2bc15cf150db9de"
+  license "MIT"
 
   depends_on "go" => :build
 
