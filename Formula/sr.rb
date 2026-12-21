@@ -1,9 +1,8 @@
 class Sr < Formula
   desc "Run Claude Code and Codex across multiple accounts"
   homepage "https://github.com/cgrunewald/sr"
-  url "https://github.com/cgrunewald/sr.git",
-      tag:      "v0.1.0",
-      revision: "ef7c7b5360d838b0d8cfbaa6b2bc15cf150db9de"
+  url "https://github.com/cgrunewald/sr/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "7331cf732de4dd3d80e6cf8f525657bb6407d10357d95eae62c35df1d8bf99ef"
   license "MIT"
 
   depends_on "go" => :build
