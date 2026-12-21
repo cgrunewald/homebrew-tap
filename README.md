@@ -14,6 +14,14 @@ sr --help
 Homebrew adds the tap automatically and builds sr with Go. Install the
 `claude` or `codex` CLI separately for each provider you use.
 
+If Git can read both repositories but Homebrew reports “Repository not
+found”, a token for another account may be overriding your GitHub login.
+Use the active GitHub CLI account for this install by running
+`env -u HOMEBREW_GITHUB_API_TOKEN brew install cgrunewald/tap/sr`.
+
+On macOS, Homebrew checks the standalone Command Line Tools before building.
+If an update is pending, you can also download a [prebuilt sr binary](https://github.com/cgrunewald/sr/releases/latest).
+
 ## Upgrade
 
 ```sh
