@@ -12,7 +12,7 @@ permissions:
 jobs:
   install:
     name: Homebrew install
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     timeout-minutes: 15
     env:
       HOMEBREW_NO_ANALYTICS: "1"
