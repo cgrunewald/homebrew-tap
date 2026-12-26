@@ -26,7 +26,7 @@ jobs:
           persist-credentials: false
       - name: Tap the proposed changes
         run: brew tap cgrunewald/tap "$GITHUB_WORKSPACE"
-      - run: brew install cgrunewald/tap/sr
+      # The command from the README. Homebrew trusts only the formulae it names.
+      - run: brew install cgrunewald/tap/sr cgrunewald/tap/homelab-cli
       - run: brew test cgrunewald/tap/sr
-      - run: brew install cgrunewald/tap/homelab-cli
       - run: brew test cgrunewald/tap/homelab-cli
