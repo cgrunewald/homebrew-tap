@@ -28,3 +28,5 @@ jobs:
         run: brew tap cgrunewald/tap "$GITHUB_WORKSPACE"
       - run: brew install cgrunewald/tap/sr
       - run: brew test cgrunewald/tap/sr
+      - run: brew install cgrunewald/tap/homelab-cli
+      - run: brew test cgrunewald/tap/homelab-cli
