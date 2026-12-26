@@ -4,7 +4,7 @@ Command-line tools for macOS and Linux:
 
 | Tool | Install | What it does |
 | --- | --- | --- |
-| [lab](https://github.com/cgrunewald/homelab-cli) | `brew install cgrunewald/tap/homelab-cli` | Manage Proxmox VMs and other Linux machines over SSH |
+| [lab](https://github.com/cgrunewald/homelab-cli) | `brew install cgrunewald/tap/sr cgrunewald/tap/homelab-cli` | Manage Proxmox VMs and other Linux machines over SSH |
 | [sr](https://github.com/cgrunewald/sr) | `brew install cgrunewald/tap/sr` | Run Claude Code, Codex, Antigravity and Grok Build across multiple accounts |
 
 Homebrew adds the tap automatically.
@@ -12,11 +12,11 @@ Homebrew adds the tap automatically.
 ## lab
 
 ```sh
-brew install cgrunewald/tap/homelab-cli
+brew install cgrunewald/tap/sr cgrunewald/tap/homelab-cli
 lab init
 ```
 
-This also installs sr and tab completion. The `lab` in Homebrew's own collection is a
+`lab` needs sr, and Homebrew installs only what you name from a tap, so name both. The `lab` in Homebrew's own collection is a
 different tool, for GitLab. Only one of the two can be installed. See the
 [lab quickstart](https://github.com/cgrunewald/homelab-cli#quickstart).
 
