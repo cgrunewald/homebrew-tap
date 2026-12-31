@@ -1,8 +1,8 @@
 class Sr < Formula
   desc "Run Claude Code, Codex, Antigravity and Grok across accounts"
   homepage "https://github.com/cgrunewald/sr"
-  url "https://github.com/cgrunewald/sr/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "b943513f670f1df74fd6f720fc4bc95f6727f918fc4024ecd561a66310dc662b"
+  url "https://github.com/cgrunewald/sr/archive/refs/tags/v0.7.2.tar.gz"
+  sha256 "3ddf7a8a5c9af7f5e6fa2486806cab9e116c5cc299dd4321e6eefa4dfbff6954"
   license "MIT"
 
   depends_on "go" => :build
