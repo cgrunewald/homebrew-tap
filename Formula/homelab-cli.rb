@@ -3,8 +3,8 @@ class HomelabCli < Formula
 
   desc "Manage Proxmox VMs and other Linux machines over SSH"
   homepage "https://github.com/cgrunewald/homelab-cli"
-  url "https://github.com/cgrunewald/homelab-cli/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "8226c12492183f416e460a2986cc6559b5bd2cc66debcb6d80af79f46c2fa99b"
+  url "https://github.com/cgrunewald/homelab-cli/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "a228de4d1f20610bb2ebd4dc1613abb64b43d491306cc23ab64628086e79a4dc"
   license "MIT"
 
   # lab asks sr which Claude accounts this computer has.
